@@ -1,0 +1,196 @@
+recipe_name,category,cooking_time,difficulty_level,servings,calories,protein,carbs,fat,fiber,instructions,ingredients,image_url
+Poha,Indian - Maharashtrian Breakfast,20,Easy,2,250,5,42,7,3,"1. Rinse poha briefly in a sieve and let it soften for 5 minutes.
+2. Heat oil; add mustard seeds, cumin, curry leaves, green chilli and peanuts.
+3. Add chopped onion and sauté until translucent.
+4. Add turmeric, salt and drained poha; mix gently and steam covered for 2–3 minutes.
+5. Finish with lemon juice, coriander and sev if desired.","Thick poha: 120 g, Onion: 1 medium, Peanuts: 20 g, Oil: 1 tbsp, Mustard seeds: 0.5 tsp, Cumin seeds: 0.5 tsp, Curry leaves: 8, Green chilli: 1, Turmeric: 0.25 tsp, Lemon juice: 1 tbsp, Coriander leaves: 2 tbsp, Salt: to taste",https://upload.wikimedia.org/wikipedia/commons/c/cb/Kanda_Poha_is_Favourite_Breakfast_of_Maharashtrian_Peoples.jpg
+Upma,Indian - South Indian Breakfast,25,Easy,2,310,7,48,9,4,"1. Dry-roast semolina on low heat until aromatic; set aside.
+2. Heat oil or ghee; crackle mustard seeds and add urad dal, chana dal, curry leaves and chilli.
+3. Add onion, ginger and vegetables; sauté for 3–4 minutes.
+4. Add water and salt; bring to a boil.
+5. Slowly add semolina while stirring continuously.
+6. Cover and cook on low heat until fluffy; finish with lemon and coriander.","Semolina/rava: 100 g, Mixed vegetables: 75 g, Onion: 1 small, Oil or ghee: 1 tbsp, Mustard seeds: 0.5 tsp, Urad dal: 1 tsp, Chana dal: 1 tsp, Ginger: 1 tsp, Green chilli: 1, Curry leaves: 8, Water: 350 ml, Coriander leaves: 2 tbsp, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Delicious_Indian_breakfast_Upma.jpg/960px-Delicious_Indian_breakfast_Upma.jpg
+Idli with Sambar,Indian - South Indian Breakfast,35,Medium,2,290,10,55,3,6,"1. Soak idli rice and urad dal separately, then grind to a smooth batter.
+2. Mix, add salt and ferment overnight until risen.
+3. Pour batter into greased idli moulds and steam for 10–12 minutes.
+4. For sambar, cook toor dal until soft.
+5. Simmer vegetables with tamarind water and sambar powder; add cooked dal.
+6. Temper mustard seeds, dried chilli and curry leaves in oil and add to sambar.","Idli rice: 150 g, Urad dal: 40 g, Toor dal: 50 g, Mixed sambar vegetables: 120 g, Tamarind: 10 g, Sambar powder: 2 tsp, Mustard seeds: 0.5 tsp, Dried red chilli: 1, Curry leaves: 8, Oil: 1 tsp, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Idli_Sambar-Noida-UP-SP004.jpg/960px-Idli_Sambar-Noida-UP-SP004.jpg
+Besan Chilla,Indian - North Indian Breakfast,20,Easy,2,260,12,28,11,5,"1. Whisk besan with water to make a pourable lump-free batter.
+2. Mix in onion, tomato, chilli, coriander, turmeric, ajwain and salt.
+3. Rest the batter for 5 minutes.
+4. Spread a ladleful on a lightly greased hot tawa.
+5. Cook both sides until golden and cooked through; serve with chutney.","Besan: 100 g, Onion: 0.5 medium, Tomato: 0.5 medium, Green chilli: 1, Coriander leaves: 2 tbsp, Ajwain: 0.25 tsp, Turmeric: 0.25 tsp, Oil: 2 tsp, Water: 120 ml, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Gram_flour_Chilla_%28Besan_ka_Cheela%29.JPG/960px-Gram_flour_Chilla_%28Besan_ka_Cheela%29.JPG
+Aloo Paratha,Indian - Punjabi Breakfast,35,Medium,2,390,9,58,13,5,"1. Boil potatoes, peel and mash until smooth.
+2. Mix potatoes with chopped chilli, coriander, cumin, amchur and salt.
+3. Knead whole-wheat flour with water and a little oil into a soft dough; rest 10 minutes.
+4. Divide dough, fill each portion with potato mixture and seal.
+5. Roll gently and cook on a hot tawa with ghee until golden on both sides.","Whole-wheat flour: 150 g, Potatoes: 250 g, Green chilli: 1, Coriander leaves: 2 tbsp, Cumin powder: 0.5 tsp, Amchur: 0.5 tsp, Ghee: 2 tsp, Water: as needed, Salt: to taste",https://upload.wikimedia.org/wikipedia/commons/f/fc/Aloo_Paratha_North_Indian.jpg
+Masala Dosa,Indian - South Indian Breakfast,40,Medium,2,360,9,58,10,5,"1. Soak rice, urad dal and fenugreek separately; grind to a smooth batter and ferment overnight.
+2. Cook potatoes with turmeric, salt and a tempering of mustard seeds, curry leaves, chilli and onion.
+3. Spread a thin layer of batter on a hot greased tawa.
+4. Drizzle a little oil and cook until crisp.
+5. Add potato masala, fold and serve with sambar and chutney.","Rice: 150 g, Urad dal: 40 g, Fenugreek seeds: 0.25 tsp, Potatoes: 200 g, Onion: 1 small, Mustard seeds: 0.5 tsp, Curry leaves: 8, Green chilli: 1, Turmeric: 0.25 tsp, Oil: 2 tsp, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Masala_Dosa_02.jpg/960px-Masala_Dosa_02.jpg
+Dal Tadka,Indian - North Indian Main Course,30,Easy,3,210,11,29,6,7,"1. Rinse toor dal and pressure-cook with turmeric and water until soft.
+2. Mash the cooked dal and adjust consistency with hot water.
+3. Heat ghee; add cumin, garlic, dried red chilli and asafoetida.
+4. Add chopped tomato and cook until soft.
+5. Pour the tempering over dal, simmer for 3 minutes and garnish with coriander.","Toor dal: 150 g, Tomato: 1 medium, Garlic: 4 cloves, Ghee: 1 tbsp, Cumin seeds: 1 tsp, Dried red chilli: 2, Turmeric: 0.25 tsp, Asafoetida: a pinch, Coriander leaves: 2 tbsp, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Dal_Tadka-Delhi.jpg/960px-Dal_Tadka-Delhi.jpg
+Chana Masala,Indian - Punjabi Main Course,40,Medium,3,290,13,43,8,10,"1. Soak chickpeas overnight and pressure-cook until tender.
+2. Heat oil; add cumin, bay leaf and chopped onion; cook until golden.
+3. Add ginger-garlic paste and cook briefly.
+4. Add tomato puree, coriander powder, cumin powder, chilli powder and chana masala; cook until thick.
+5. Add chickpeas and some cooking liquid; simmer for 15 minutes.
+6. Finish with amchur, garam masala and coriander.","Dried chickpeas: 180 g, Onion: 1 large, Tomato: 2 medium, Ginger-garlic paste: 1 tbsp, Oil: 1 tbsp, Cumin seeds: 1 tsp, Coriander powder: 1 tsp, Cumin powder: 0.5 tsp, Red chilli powder: 0.5 tsp, Chana masala: 1 tsp, Amchur: 0.5 tsp, Garam masala: 0.5 tsp, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Chana_masala.jpg/960px-Chana_masala.jpg
+Rajma Masala,Indian - Punjabi Main Course,45,Medium,3,300,14,45,7,11,"1. Soak rajma overnight; pressure-cook with fresh water until completely soft.
+2. Heat oil and sauté cumin and finely chopped onion until golden.
+3. Add ginger-garlic paste, then tomato puree and powdered spices.
+4. Cook masala until thick and oil begins to separate.
+5. Add cooked rajma and cooking liquid; simmer for 15–20 minutes.
+6. Mash a few beans to thicken; garnish with coriander.","Rajma: 180 g, Onion: 1 large, Tomato: 2 medium, Ginger-garlic paste: 1 tbsp, Oil: 1 tbsp, Cumin seeds: 1 tsp, Coriander powder: 1 tsp, Turmeric: 0.25 tsp, Red chilli powder: 0.5 tsp, Garam masala: 0.5 tsp, Coriander leaves: 2 tbsp, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Rajma_Masala_%2832081557778%29.jpg/960px-Rajma_Masala_%2832081557778%29.jpg
+Paneer Butter Masala,Indian - North Indian Main Course,35,Medium,3,390,17,18,29,3,"1. Heat a little butter; sauté onion, ginger, garlic, cashews and tomatoes until soft.
+2. Cool and blend into a smooth puree.
+3. Heat remaining butter; add chilli powder and the puree; simmer until glossy.
+4. Add water, salt, garam masala and paneer cubes.
+5. Simmer gently for 5 minutes; stir in cream and kasuri methi.","Paneer: 250 g, Tomato: 250 g, Onion: 1 medium, Cashews: 15 g, Butter: 25 g, Fresh cream: 30 ml, Ginger: 10 g, Garlic: 4 cloves, Kashmiri chilli powder: 1 tsp, Garam masala: 0.5 tsp, Kasuri methi: 1 tsp, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Butter_Roti_and_Paneer_Butter_Masala_at_Praha.jpg/960px-Butter_Roti_and_Paneer_Butter_Masala_at_Praha.jpg
+Palak Paneer,Indian - North Indian Main Course,30,Medium,3,280,16,14,18,5,"1. Blanch spinach for 2 minutes and transfer to cold water.
+2. Blend spinach with green chilli into a smooth puree.
+3. Sauté cumin, onion, ginger and garlic in oil until soft.
+4. Add tomato and cook until pulpy; add spinach puree and simmer gently.
+5. Add paneer cubes, salt and garam masala; cook for 4–5 minutes.","Spinach: 300 g, Paneer: 200 g, Onion: 1 medium, Tomato: 1 medium, Ginger: 10 g, Garlic: 3 cloves, Green chilli: 1, Oil: 1 tbsp, Cumin seeds: 0.5 tsp, Garam masala: 0.5 tsp, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Palak_Paneer_%2853569672035%29.jpg/960px-Palak_Paneer_%2853569672035%29.jpg
+Baingan Bharta,Indian - Punjabi Main Course,35,Medium,3,170,4,20,9,7,"1. Prick the eggplant and roast over a flame or in an oven until the skin chars and flesh softens.
+2. Cool, peel and mash the flesh.
+3. Heat oil; sauté cumin, onion, chilli, ginger and garlic.
+4. Add tomatoes and cook until soft.
+5. Mix in mashed eggplant, salt and coriander; cook for 5–7 minutes.","Large eggplant: 1 (about 500 g), Onion: 1 medium, Tomato: 2 medium, Garlic: 4 cloves, Ginger: 1 tsp, Green chilli: 1, Oil: 1 tbsp, Cumin seeds: 0.5 tsp, Coriander leaves: 2 tbsp, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Baigan_Bharta_from_Nagpur.JPG/960px-Baigan_Bharta_from_Nagpur.JPG
+Aloo Gobi,Indian - North Indian Main Course,30,Easy,3,190,5,27,8,6,"1. Cut potatoes and cauliflower into bite-sized pieces.
+2. Heat oil; add cumin seeds, then onion and ginger; sauté until soft.
+3. Add turmeric, coriander powder and chilli powder.
+4. Add potatoes and cauliflower with a splash of water; cover and cook until tender.
+5. Stir occasionally; finish with garam masala and coriander.","Potatoes: 250 g, Cauliflower: 300 g, Onion: 1 medium, Ginger: 1 tsp, Oil: 1 tbsp, Cumin seeds: 0.5 tsp, Turmeric: 0.25 tsp, Coriander powder: 1 tsp, Red chilli powder: 0.5 tsp, Garam masala: 0.5 tsp, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Aloo_Gobi_Matar_%2849653225183%29.jpg/960px-Aloo_Gobi_Matar_%2849653225183%29.jpg
+Gujarati Undhiyu,Indian - Gujarati Main Course,55,Hard,4,320,9,39,15,10,"1. Prepare and cut seasonal vegetables, yam and potatoes into similar-sized pieces.
+2. Mix chopped methi leaves, gram flour, coconut, sesame, ginger, chilli, coriander and spices into a stuffing mixture.
+3. Stuff small vegetables where practical and coat remaining vegetables lightly with the mixture.
+4. Heat oil in a heavy pan; layer vegetables with a little water.
+5. Cover and cook on low heat until all vegetables are tender, turning gently.
+6. Garnish with coriander and coconut.","Surti papdi or flat beans: 200 g, Potatoes: 150 g, Purple yam: 100 g, Brinjal: 2 small, Methi leaves: 50 g, Besan: 2 tbsp, Fresh coconut: 2 tbsp, Sesame seeds: 1 tbsp, Ginger: 1 tbsp, Green chilli: 2, Oil: 2 tbsp, Coriander leaves: 2 tbsp, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Chapdi_Undhiyu_%28Tavo%29.JPG/960px-Chapdi_Undhiyu_%28Tavo%29.JPG
+Gujarati Kadhi,Indian - Gujarati Main Course,25,Easy,3,150,6,20,5,2,"1. Whisk yogurt, besan and water until smooth.
+2. Add turmeric, ginger, green chilli, jaggery and salt.
+3. Bring to a gentle boil while stirring to prevent curdling.
+4. Simmer for 10–12 minutes until lightly thickened.
+5. Heat ghee; crackle mustard, cumin, fenugreek, dried chilli and curry leaves; pour over kadhi.","Plain yogurt: 250 g, Besan: 2 tbsp, Water: 500 ml, Ginger: 1 tsp, Green chilli: 1, Jaggery: 1 tsp, Ghee: 1 tsp, Mustard seeds: 0.5 tsp, Cumin seeds: 0.5 tsp, Fenugreek seeds: a pinch, Curry leaves: 8, Turmeric: 0.25 tsp, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Gujarati_Kadhi.jpg/960px-Gujarati_Kadhi.jpg
+Vegetable Pulao,Indian - North Indian Rice,30,Easy,3,330,7,57,8,5,"1. Rinse basmati rice and soak for 15 minutes; drain.
+2. Heat ghee or oil; add cumin, bay leaf, cloves and cardamom.
+3. Add sliced onion, ginger and mixed vegetables; sauté briefly.
+4. Add rice, salt and measured water; bring to a boil.
+5. Cover and cook on low heat until rice is fluffy and water is absorbed.
+6. Rest for 5 minutes before fluffing.","Basmati rice: 180 g, Mixed vegetables: 150 g, Onion: 1 medium, Ghee: 1 tbsp, Cumin seeds: 0.5 tsp, Bay leaf: 1, Cloves: 2, Green cardamom: 2, Ginger: 1 tsp, Water: 360 ml, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Andhara_vegetable_pulao_at_Social_dinner_of_WCI_2023_Day-0_at_Hyatt_Hyderabad_Gachibowli.jpg/960px-Andhara_vegetable_pulao_at_Social_dinner_of_WCI_2023_Day-0_at_Hyatt_Hyderabad_Gachibowli.jpg
+Vegetable Biryani,Indian - Hyderabadi Rice,60,Hard,4,420,10,64,14,7,"1. Rinse and soak basmati rice for 20 minutes; boil with whole spices until about 70% cooked and drain.
+2. Sauté onions until golden; reserve some for garnish.
+3. Cook mixed vegetables with yogurt, ginger-garlic paste, biryani masala, mint and coriander.
+4. Layer partially cooked rice over the vegetables.
+5. Add saffron milk and fried onions; seal and cook on low heat for 20 minutes.
+6. Rest briefly and gently mix before serving.","Basmati rice: 300 g, Mixed vegetables: 350 g, Yogurt: 100 g, Onion: 2 medium, Ginger-garlic paste: 1 tbsp, Oil or ghee: 2 tbsp, Biryani masala: 2 tsp, Mint leaves: 0.25 cup, Coriander leaves: 0.25 cup, Saffron: a pinch, Milk: 2 tbsp, Bay leaf: 1, Cloves: 3, Salt: to taste",https://upload.wikimedia.org/wikipedia/commons/7/7f/Hyderabadi_Veg_Biryani.jpg
+Lemon Rice,Indian - South Indian Rice,20,Easy,2,300,6,49,9,3,"1. Cook rice and spread it on a plate to cool slightly.
+2. Heat oil; add mustard seeds, peanuts, chana dal, urad dal, dried chilli and curry leaves.
+3. Add turmeric and switch off the heat.
+4. Stir in lemon juice and salt.
+5. Fold the tempering through the rice without mashing the grains.","Cooked rice: 300 g, Peanuts: 20 g, Oil: 1 tbsp, Mustard seeds: 0.5 tsp, Chana dal: 1 tsp, Urad dal: 1 tsp, Dried red chilli: 1, Curry leaves: 8, Turmeric: 0.25 tsp, Lemon juice: 2 tbsp, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Chitranna_%28Lemon_Rice%29_prepared_by_an_indian_woman.jpg/960px-Chitranna_%28Lemon_Rice%29_prepared_by_an_indian_woman.jpg
+Vegetable Khichdi,Indian - Home-style One Pot Meal,30,Easy,3,260,9,43,6,6,"1. Rinse rice and moong dal together.
+2. Heat ghee; add cumin, asafoetida, ginger and turmeric.
+3. Add chopped vegetables, rice, dal, salt and water.
+4. Pressure-cook for 3–4 whistles or until soft.
+5. Stir to a porridge-like consistency and adjust water; serve warm.","Rice: 100 g, Yellow moong dal: 75 g, Carrot: 1 small, Peas: 40 g, Potato: 1 small, Ghee: 1 tbsp, Cumin seeds: 0.5 tsp, Ginger: 1 tsp, Turmeric: 0.25 tsp, Asafoetida: a pinch, Water: 700 ml, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Daliya_khichdi_%2857900%29.jpg/960px-Daliya_khichdi_%2857900%29.jpg
+Pav Bhaji,Indian - Mumbai Street Food,40,Medium,3,390,9,52,16,8,"1. Pressure-cook potatoes, cauliflower, peas and carrots until soft; mash coarsely.
+2. Heat butter and sauté onion, capsicum and ginger-garlic paste.
+3. Add tomatoes and pav bhaji masala; cook until pulpy.
+4. Add mashed vegetables and a little cooking water; mash and simmer until thick.
+5. Finish with butter, lemon and coriander.
+6. Toast pav on a buttered tawa and serve.","Potatoes: 250 g, Cauliflower: 150 g, Green peas: 75 g, Carrot: 1 small, Onion: 1 large, Capsicum: 1 medium, Tomato: 3 medium, Butter: 30 g, Ginger-garlic paste: 1 tbsp, Pav bhaji masala: 2 tsp, Pav buns: 6, Lemon: 1, Coriander leaves: 2 tbsp, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Bhaji_pav_2.jpg/960px-Bhaji_pav_2.jpg
+Misal Pav,Indian - Maharashtrian Street Food,50,Medium,3,360,15,48,12,9,"1. Soak matki overnight, drain and sprout; steam until tender.
+2. Heat oil; sauté onion, ginger-garlic paste and tomato.
+3. Add goda masala, chilli powder and turmeric; cook until fragrant.
+4. Add sprouts and water; simmer to make the usal.
+5. Prepare a thin spicy kat by simmering the masala gravy separately or with extra water.
+6. Serve usal topped with kat, farsan, onion and coriander alongside pav.","Matki/moth beans: 150 g dry, Onion: 2 medium, Tomato: 2 medium, Ginger-garlic paste: 1 tbsp, Oil: 1 tbsp, Goda masala: 2 tsp, Red chilli powder: 1 tsp, Turmeric: 0.25 tsp, Farsan: 50 g, Pav: 6, Coriander leaves: 2 tbsp, Lemon: 1, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/%2AMisal_Pav%2A.jpg/960px-%2AMisal_Pav%2A.jpg
+Dhokla,Indian - Gujarati Snack,30,Medium,4,190,8,28,5,4,"1. Whisk besan, yogurt, water, turmeric, lemon juice, sugar and salt into a smooth batter.
+2. Just before steaming, fold in fruit salt gently.
+3. Pour into a greased steaming tray and steam for 15–18 minutes.
+4. Cool slightly and cut into squares.
+5. Temper mustard seeds, sesame, curry leaves and green chilli in oil with a little water and sugar; pour over dhokla.
+6. Garnish with coriander.","Besan: 150 g, Yogurt: 60 g, Water: 120 ml, Lemon juice: 1 tbsp, Sugar: 1 tsp, Fruit salt/Eno: 1 tsp, Turmeric: 0.25 tsp, Oil: 2 tsp, Mustard seeds: 0.5 tsp, Sesame seeds: 1 tsp, Curry leaves: 8, Green chilli: 1, Salt: to taste",https://upload.wikimedia.org/wikipedia/commons/4/40/Gujarati_Dhokla_%28Khaman_Dhokla%29.jpg
+Medu Vada,Indian - South Indian Snack,35,Medium,3,280,10,35,11,4,"1. Soak urad dal for 4 hours and drain very well.
+2. Grind with minimal water to a thick fluffy batter.
+3. Mix in chopped onion, chilli, ginger, curry leaves, pepper and salt.
+4. Wet your hand, shape a ring with a hole in the centre and slide carefully into hot oil.
+5. Fry on medium heat until crisp and golden; drain and serve.","Urad dal: 180 g, Onion: 0.5 small, Green chilli: 1, Ginger: 1 tsp, Curry leaves: 8, Black pepper: 0.5 tsp, Oil for frying: as needed, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Aesthetic_Medu_Vadai.jpg/960px-Aesthetic_Medu_Vadai.jpg
+Chicken Curry,Indian - Home-style Chicken Main Course,45,Medium,4,330,32,9,19,2,"1. Marinate chicken with yogurt, turmeric, chilli powder and salt for 20 minutes.
+2. Heat oil; sauté whole spices and sliced onion until golden.
+3. Add ginger-garlic paste and tomato; cook until soft.
+4. Add coriander powder and garam masala; cook the masala until fragrant.
+5. Add chicken and sear, then add water and cover.
+6. Simmer until chicken reaches a safe internal temperature of 74°C; garnish with coriander.","Chicken, bone-in: 600 g, Yogurt: 80 g, Onion: 2 medium, Tomato: 2 medium, Ginger-garlic paste: 1 tbsp, Oil: 1 tbsp, Turmeric: 0.5 tsp, Red chilli powder: 1 tsp, Coriander powder: 2 tsp, Garam masala: 0.5 tsp, Bay leaf: 1, Cinnamon: 2 cm, Coriander leaves: 2 tbsp, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Chicken-masala-Indian-curry-in-olive-oil.jpg/960px-Chicken-masala-Indian-curry-in-olive-oil.jpg
+Chicken Tikka,Indian - Punjabi Starter,35,Medium,3,260,34,7,11,1,"1. Cut boneless chicken into even cubes.
+2. Mix yogurt, ginger-garlic paste, lemon juice, chilli, turmeric, cumin, garam masala and salt.
+3. Coat chicken and marinate for at least 30 minutes under refrigeration.
+4. Thread onto skewers and grill or bake at 220°C, turning once, until browned and cooked through to 74°C internally.
+5. Rest briefly and serve with lemon and mint chutney.","Boneless chicken: 450 g, Thick yogurt: 100 g, Ginger-garlic paste: 1 tbsp, Lemon juice: 1 tbsp, Kashmiri chilli powder: 1 tsp, Turmeric: 0.25 tsp, Cumin powder: 0.5 tsp, Garam masala: 0.5 tsp, Oil: 1 tbsp, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Chicken_Tikka.jpg/960px-Chicken_Tikka.jpg
+Egg Curry,Indian - North Indian Main Course,30,Easy,3,250,15,12,16,2,"1. Boil eggs for 9–10 minutes, cool, peel and make shallow slits.
+2. Heat oil; sauté cumin and onion until golden.
+3. Add ginger-garlic paste and tomatoes; cook until soft.
+4. Add turmeric, chilli, coriander powder and garam masala.
+5. Add water and simmer to make gravy; add eggs and cook for 5 minutes.
+6. Garnish with coriander.","Eggs: 4, Onion: 1 large, Tomato: 2 medium, Ginger-garlic paste: 1 tsp, Oil: 1 tbsp, Cumin seeds: 0.5 tsp, Turmeric: 0.25 tsp, Red chilli powder: 0.5 tsp, Coriander powder: 1 tsp, Garam masala: 0.5 tsp, Coriander leaves: 2 tbsp, Salt: to taste",https://upload.wikimedia.org/wikipedia/commons/3/3a/Chettinad_Egg_masala.jpg
+Fish Curry,Indian - Kerala-style Main Course,35,Medium,3,280,27,8,16,1,"1. Clean fish and season lightly with salt and turmeric.
+2. Soak tamarind or kodampuli in warm water.
+3. Heat coconut oil; add mustard seeds, fenugreek, curry leaves, ginger, garlic and shallots.
+4. Add chilli and coriander powders; stir briefly without burning.
+5. Add tamarind water and coconut milk or water; simmer.
+6. Add fish and cook gently until opaque and flaky; avoid stirring vigorously.","Firm fish: 450 g, Shallots: 8, Ginger: 1 tbsp, Garlic: 4 cloves, Coconut milk: 150 ml, Tamarind or kodampuli: 15 g, Coconut oil: 1 tbsp, Mustard seeds: 0.5 tsp, Fenugreek seeds: a pinch, Curry leaves: 10, Kashmiri chilli powder: 1 tsp, Coriander powder: 1 tsp, Turmeric: 0.25 tsp, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Meen_curry_2_%28cropped%29.JPG/960px-Meen_curry_2_%28cropped%29.JPG
+Chicken Chettinad,Indian - Tamil Nadu Main Course,50,Hard,4,360,31,11,21,2,"1. Dry-roast coriander seeds, fennel, cumin, pepper, dried chillies, cinnamon, cloves and coconut; grind to a paste with water.
+2. Heat oil; sauté curry leaves and sliced onion until golden.
+3. Add ginger-garlic paste and tomatoes; cook until soft.
+4. Add chicken and the ground masala; coat well.
+5. Add water, cover and simmer until chicken is fully cooked to 74°C internally.
+6. Adjust salt and garnish with coriander.","Chicken: 600 g, Onion: 2 medium, Tomato: 2 medium, Ginger-garlic paste: 1 tbsp, Coriander seeds: 2 tsp, Fennel seeds: 1 tsp, Cumin seeds: 0.5 tsp, Black pepper: 1 tsp, Dried red chilli: 3, Cinnamon: 2 cm, Cloves: 3, Fresh coconut: 2 tbsp, Curry leaves: 10, Oil: 1 tbsp, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/ChickenChettinad.JPG/960px-ChickenChettinad.JPG
+Rava Dosa,Indian - South Indian Breakfast,25,Easy,2,310,7,48,9,2,"1. Mix rava, rice flour and all-purpose flour with cumin, pepper, chilli, ginger, onion and salt.
+2. Add enough water to make a very thin, watery batter; rest 15 minutes.
+3. Stir batter before each dosa.
+4. Pour from the outside toward the centre onto a hot greased tawa; do not spread like regular dosa.
+5. Drizzle oil and cook until crisp; fold and serve.","Rava/semolina: 80 g, Rice flour: 40 g, All-purpose flour: 20 g, Onion: 0.5 small, Green chilli: 1, Ginger: 1 tsp, Cumin seeds: 0.5 tsp, Black pepper: 0.25 tsp, Oil: 2 tsp, Water: 450 ml, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Rava_Dosa.jpg/960px-Rava_Dosa.jpg
+Pesarattu,Indian - Andhra Breakfast,25,Easy,2,280,14,42,6,7,"1. Soak whole green moong dal for 6 hours; drain.
+2. Grind with ginger, green chilli, cumin and water to a smooth pourable batter.
+3. Add salt and chopped onion.
+4. Spread batter on a hot tawa like a dosa.
+5. Drizzle a little oil and cook both sides until crisp; serve with chutney.","Whole green moong: 150 g, Ginger: 1 tsp, Green chilli: 1, Cumin seeds: 0.5 tsp, Onion: 0.5 medium, Oil: 2 tsp, Water: as needed, Salt: to taste",https://upload.wikimedia.org/wikipedia/commons/6/6c/Pesarattu.jpg
+Kadhi Pakora,Indian - Punjabi Main Course,45,Medium,4,300,9,27,17,4,"1. Whisk yogurt, besan, turmeric, chilli powder and water until smooth; simmer gently while stirring until thickened.
+2. For pakora, mix besan with sliced onion, chilli, ajwain, salt and a little water.
+3. Drop small portions into hot oil and fry until cooked and golden.
+4. Prepare a tempering of ghee, cumin, mustard, dried chilli and fenugreek.
+5. Add pakora to kadhi shortly before serving and pour over the tempering.","Yogurt: 300 g, Besan: 150 g, Onion: 1 large, Green chilli: 2, Turmeric: 0.5 tsp, Red chilli powder: 0.5 tsp, Ajwain: 0.25 tsp, Ghee: 1 tsp, Cumin seeds: 0.5 tsp, Mustard seeds: 0.5 tsp, Oil for frying: as needed, Water: 700 ml, Salt: to taste",https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Kadhi_Pakora.jpg/960px-Kadhi_Pakora.jpg
+Matar Paneer,Indian - North Indian Main Course,35,Medium,3,320,16,22,19,5,"1. Heat oil and sauté onion, ginger and garlic until soft.
+2. Add tomatoes, cashews and spices; cook until pulpy, cool and blend.
+3. Return gravy to the pan and simmer with water until smooth.
+4. Add peas and cook until tender.
+5. Add paneer cubes and garam masala; simmer gently for 4 minutes.
+6. Finish with coriander and a little cream if desired.","Paneer: 200 g, Green peas: 150 g, Onion: 1 medium, Tomato: 2 medium, Cashews: 10 g, Ginger: 1 tsp, Garlic: 3 cloves, Oil: 1 tbsp, Cumin seeds: 0.5 tsp, Coriander powder: 1 tsp, Turmeric: 0.25 tsp, Garam masala: 0.5 tsp, Salt: to taste",https://upload.wikimedia.org/wikipedia/commons/2/25/08_mutter_paneer_%283357760253%29.jpg
+Kheer,Indian - Dessert,35,Easy,4,260,7,42,7,1,"1. Rinse rice and soak for 15 minutes; drain.
+2. Bring milk to a gentle boil in a heavy pan.
+3. Add rice and simmer on low heat, stirring often, until rice is soft and milk thickens.
+4. Add sugar, cardamom and chopped nuts.
+5. Simmer for 3–4 minutes; serve warm or chilled.","Full-fat milk: 1 litre, Basmati rice: 50 g, Sugar: 60 g, Almonds: 15 g, Cashews: 15 g, Cardamom powder: 0.25 tsp, Saffron: a few strands",https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Kheer.jpg/960px-Kheer.jpg
+Gajar Halwa,Indian - Dessert,45,Medium,4,300,6,40,14,3,"1. Wash, peel and grate carrots.
+2. Heat ghee in a heavy pan and sauté carrots for 5 minutes.
+3. Add milk and cook on medium-low heat, stirring until the milk reduces and carrots soften.
+4. Add sugar and cook until the mixture thickens.
+5. Stir in cardamom and chopped nuts; cook until glossy.","Carrots: 500 g, Full-fat milk: 400 ml, Sugar: 70 g, Ghee: 25 g, Almonds: 15 g, Cashews: 15 g, Cardamom powder: 0.25 tsp",https://upload.wikimedia.org/wikipedia/commons/c/cb/Cuisine_%28268%29_44.jpg
+Besan Ladoo,Indian - Dessert,35,Medium,4,330,8,34,19,5,"1. Heat ghee in a heavy pan on low heat.
+2. Add besan and roast slowly, stirring continuously, until fragrant and golden; do not burn.
+3. Cool until warm, not hot.
+4. Mix in powdered sugar, cardamom and chopped nuts.
+5. Shape into small ladoos and let set.","Besan: 200 g, Ghee: 90 g, Powdered sugar: 120 g, Almonds: 15 g, Cardamom powder: 0.5 tsp",https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Laddu_Sweet.JPG/960px-Laddu_Sweet.JPG
+Sooji Halwa,Indian - Dessert,20,Easy,4,280,5,42,10,2,"1. Heat ghee in a pan and roast semolina on low heat until aromatic and lightly golden.
+2. In another pan, bring water to a boil with sugar and cardamom.
+3. Carefully pour hot liquid into semolina while stirring to avoid lumps.
+4. Cook until thick and the ghee begins to release.
+5. Garnish with nuts and serve warm.","Semolina/rava: 150 g, Ghee: 45 g, Sugar: 100 g, Water: 500 ml, Cardamom powder: 0.25 tsp, Cashews: 15 g, Raisins: 15 g",https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Halowa.jpg/960px-Halowa.jpg

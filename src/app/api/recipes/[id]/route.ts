@@ -25,6 +25,9 @@ export function getVideoUrl(recipeName: string): string {
   if (name.includes('butter chicken')) return 'https://www.youtube.com/embed/a03U45jFxOI';
   if (name.includes('salad')) return 'https://www.youtube.com/embed/U33e8bY4v-Q';
   return 'https://www.youtube.com/embed/w77zP6-oXgI';
+  if (name.includes('butter chicken') || name.includes('chicken')) return 'https://www.youtube.com/embed/a03U45jFxOI';
+  // Use verified working YouTube video id as default fallback
+  return 'https://www.youtube.com/embed/a03U45jFxOI';
 }
 
 // GET /api/recipes/[id] - Fetch detailed recipe by ID

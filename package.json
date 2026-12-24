@@ -9,11 +9,10 @@
     "start": "next start",
     "lint": "eslint",
     "test": "tsx --test tests/*.test.ts",
+    "db:generate": "prisma generate",
     "db:deploy": "prisma migrate deploy",
-    "db:migration:create": "prisma migrate dev",
-    "db:push": "prisma db push && prisma generate",
+    "db:migration": "prisma migrate dev",
     "db:seed": "prisma db seed",
-    "db:setup": "prisma migrate deploy && prisma db seed",
     "create:superadmin": "tsx --env-file=.env scripts/create-superadmin.ts"
   },
   "dependencies": {
