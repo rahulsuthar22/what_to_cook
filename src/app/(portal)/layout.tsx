@@ -3,7 +3,7 @@
 import React, { useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import { useAuth } from '@/context/AuthContext';
-import Sidebar from '@/components/Sidebar';
+import PortalHeader from '@/components/PortalHeader';
 
 export default function PortalLayout({
   children,
@@ -52,7 +52,7 @@ export default function PortalLayout({
 
   return (
     <div className="app-container">
-      <Sidebar />
+      <PortalHeader />
       <main className="main-content">
         {children}
       </main>

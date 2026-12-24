@@ -1,6 +1,13 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { prisma } from '@/config/db';
+import { getRecipeRecommendations } from '@/lib/recommendation-engine';
 
+/**
+ * Legacy recipe recommendation endpoint (maintained with 100% backward compatibility).
+ * Powered by the upgraded weighted recommendation engine with alias matching and classifications.
+ * 
+ * POST /api/recipes/recommend
+ * Body: { ingredients: string[] }
+ */
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
@@ -13,50 +20,8 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const lowercaseIngredients = ingredients.map((ing: string) => ing.trim().toLowerCase());
-
-    // Execute the advanced scoring algorithm via Prisma raw SQL query
-    const result = await prisma.$queryRaw<any[]>`
-      SELECT 
-        r.id AS recipe_id, 
-        r.recipe_name, 
-        r.category, 
-        r.cooking_time, 
-        r.difficulty_level, 
-        r.image_url, 
-        r.calories,
-        r.instructions,
-        COUNT(ri.ingredient_id)::int AS total_ingredients_needed,
-        SUM(CASE WHEN LOWER(i.ingredient_name) = ANY(${lowercaseIngredients}) THEN 1 ELSE 0 END)::int AS matched_ingredients_count,
-        COALESCE(
-          json_agg(
-            json_build_object(
-              'name', i.ingredient_name, 
-              'quantity', ri.quantity,
-              'matched', LOWER(i.ingredient_name) = ANY(${lowercaseIngredients})
-            )
-          ) FILTER (WHERE i.id IS NOT NULL), 
-          '[]'
-        ) AS ingredients_details
-      FROM recipes r
-      LEFT JOIN recipe_ingredients ri ON r.id = ri.recipe_id
-      LEFT JOIN ingredients i ON ri.ingredient_id = i.id
-      GROUP BY r.id
-      HAVING SUM(CASE WHEN LOWER(i.ingredient_name) = ANY(${lowercaseIngredients}) THEN 1 ELSE 0 END) > 0
-      ORDER BY 
-        matched_ingredients_count DESC, 
-        total_ingredients_needed ASC, 
-        r.recipe_name ASC;
-    `;
-
-    const recommendations = result.map(row => {
-      const total = row.total_ingredients_needed || 1;
-      const matched = row.matched_ingredients_count || 0;
-      const match_percentage = Math.round((matched / total) * 100);
-      return {
-        ...row,
-        match_percentage,
-      };
+    const recommendations = await getRecipeRecommendations({
+      ingredientNames: ingredients,
     });
 
     return NextResponse.json({ success: true, recommendations });
